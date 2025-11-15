@@ -1,7 +1,7 @@
 **PRÁCTICAS DE INTERACCIÓN PERSONA-ORDENADOR I  
 GRADO EN INGENIERÍA INFORMÁTICA  
 2025/2026**
-
+[EnunciadoPractica2526_TPVComida.pdf](https://github.com/user-attachments/files/23563675/EnunciadoPractica2526_TPVComida.pdf)
 ---
 
 ## **OBJETIVO**
