@@ -23,6 +23,13 @@ Pestaña pedidos
 
 ---
 
+## Opcionales
+Pedido actual pudiese comprimirse al lateral derecho y cambiar su tamaño.
+Pop-ups variados(confirmar, finalizar pedido, ayuda, info...).
+
+
+---
+
 ## ✔️ Control de Estado
 
 - [✔️] Hito 1 terminado  
