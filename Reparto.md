@@ -16,9 +16,13 @@ Pestaña clientes
 
 ## Darío
 Barra de opciones base ✔️
+
 Pedido actual base ✔️
+
 Menu lateral base ✔️
+
 Login base ✔️
+
 Pestaña pedidos
 
 ---
