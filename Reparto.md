@@ -54,13 +54,11 @@ Guiar al usuario.
 
 - [✔️] Hito 1 terminado  
 
-- [ ] Hito 2 terminado
+- [ ] Hito 2 diseño terminado
 
--- [ ] Hito 2 diseño terminado
+- [ ] Hito 2 logica terminado
 
--- [ ] Hito 2 logica terminado
-
--- [ ] Hito 2 detalles y perfeccion terminado
+- [ ] Hito 2 detalles y perfeccion terminado
 
 - [ ] Prototipo funcional  
 
