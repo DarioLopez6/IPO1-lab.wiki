@@ -53,11 +53,18 @@ Guiar al usuario.
 ## ✔️ Control de Estado
 
 - [✔️] Hito 1 terminado  
+
 - [ ] Hito 2 terminado
+
 -- [ ] Hito 2 diseño terminado
+
 -- [ ] Hito 2 logica terminado
+
 -- [ ] Hito 2 detalles y perfeccion terminado
+
 - [ ] Prototipo funcional  
+
 - [ ] Memoria completa  
+
 - [ ] Vídeo grabado  
 
