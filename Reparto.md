@@ -9,7 +9,7 @@ Pestaña productos
 
 ---
 
-## Víctor
+## Víctor (Ha superado las dificultades para conseguir el entorno de trabajo ✔️)
 Pestaña clientes
 
 ---
@@ -17,21 +17,32 @@ Pestaña clientes
 ## Darío
 Barra de opciones base ✔️
 
+Barra de opciones con logica intermedia✔️
+
 Pedido actual base ✔️
+
+Pedido actual con logica intermedia✔️
 
 Menu lateral base ✔️
 
 Login base ✔️
 
-Pestaña pedidos
+Login con logica intermedia ✔️
+
+Pestaña pedidos base ✔️
+
+Pestaña pedidos con logica base ✔️
 
 ---
 
 ## Opcionales
 Pedido actual pudiese comprimirse al lateral derecho y cambiar su tamaño.
 
-
 Pop-ups variados(confirmar, finalizar pedido, ayuda, info...).
+
+Ver las reglas IPO. IMPORTANTE
+
+ReSize de ventanas.
 
 
 ---
