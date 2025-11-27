@@ -16,7 +16,7 @@
 
 ---
 
-## Diseño visual
+## [Diseño visual](./Diseño)
 - **Colores**:  
   - Usar tonos **blancos**, **naranjas** y **colores muy claros**.
 - **Botones**:  
