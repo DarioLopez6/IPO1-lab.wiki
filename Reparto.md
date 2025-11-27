@@ -12,6 +12,17 @@ Pestaña productos
 ## Víctor (Ha superado las dificultades para conseguir el entorno de trabajo ✔️)
 Pestaña clientes
 
+{
+
+añadir buscador(busca por  nombre/apellidos del cliente).
+añadir boton de "añadir cliente". (sale una pequeña ventana para meter los datos del nuevo cliente).
+contenedor scrolleable de izquierda a derecha para los clientes(de cada cliente se vera foto, nombre, correo, numero de telefono si cabe).
+contenedor de datos variados debajo, con la informacion del cliente seleccionado.
+para mas mejoras mirar la foto de banani en el README.
+
+
+}
+
 ---
 
 ## Darío
