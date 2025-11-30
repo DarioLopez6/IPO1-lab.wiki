@@ -51,13 +51,34 @@ Pedido actual pudiese comprimirse al lateral derecho y cambiar su tamaño.
 
 Pop-ups variados(confirmar, finalizar pedido, ayuda, info...). (PREGUNTAR A LA PRODE SOBRE LOS POP-UPs)
 
-Ver las reglas IPO. IMPORTANTE
-
-ReSize de ventanas(no todas).
-
 Más mensajes de error en rojo.
 
-Guiar al usuario.
+Producto, radiobuttoms de tipos de plato.
+
+Producto, como se muestran los productos(informacion que pide el enunciado)
+
+Pedidos (informacion que pide el enunciado)
+
+Añadir, quitar y modificar cualquier objeto
+
+clientes (informacion que pide el enunciado)
+
+añadir ejemplos de prueba
+
+Boton de ayuda en todas las ventanas.
+
+Adaptación a las preferencias o necesidades particulares de los usuarios. Algunos ejemplos pueden ser: cambio de tipo 
+de fuente o de su tamaño; modificación del layout; modificación del look & feel, etc. Las capacidades de adaptación 
+de la interfaz son opcionales y quien desee incluirlas en su prototipo deberá investigar acerca de cómo 
+implementarlas.  (OPCIONAL).
+
+uso de tooltips, etc.
+
+cuadros de diálogo para confirmacion que pueden ocasionar error, pérdida o modificación de datos ect...
+
+Información de autoría de la aplicación (autor/es, fecha de realización, versión, etc.).  
+
+Perfeciones de funcionamiento/diseño/ect...
 
 ---
 
