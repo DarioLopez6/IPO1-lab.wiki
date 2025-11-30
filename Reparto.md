@@ -7,6 +7,20 @@ A continuación se muestra una propuesta clara y organizada para repartir las ta
 ## Rubén
 Pestaña productos
 
+{
+
+-Poner boton para añadir/modificar/eliminar platos
+
+-Los radiobuttoms(ensalada, huevos, arroces y pasta y pescados) solo deberan aparecer si se ha seleccionado "primeros" o "segundos"
+
+-Se debe poder ver de cada plato: foto, nombre, ingrdientes principales, alergenos y precio.
+
+-Si es posible los platos se veran en pequeños borders de forma que haya filas y columnas(No solo filas como actualmente)
+
+-Ceñirse al [tipo de estilo de la app](./Diseño) y que quede todo bonito y con iconos
+
+}
+
 ---
 
 ## Víctor (Ha superado las dificultades para conseguir el entorno de trabajo ✔️)
