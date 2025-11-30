@@ -77,6 +77,8 @@ Añadir, quitar y modificar cualquier objeto
 
 clientes (informacion que pide el enunciado)
 
+CUIDADO error logicos(ejem. Nº telefono= 2325ma.-) IMPORTANTE
+
 entrega a domicilio solo si telefono
 
 mejora de login
