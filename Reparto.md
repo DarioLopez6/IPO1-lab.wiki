@@ -63,6 +63,8 @@ Añadir, quitar y modificar cualquier objeto
 
 clientes (informacion que pide el enunciado)
 
+mejora de login
+
 añadir ejemplos de prueba
 
 Boton de ayuda en todas las ventanas.
