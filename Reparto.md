@@ -63,6 +63,8 @@ Añadir, quitar y modificar cualquier objeto
 
 clientes (informacion que pide el enunciado)
 
+entrega a domicilio solo si telefono
+
 mejora de login
 
 añadir ejemplos de prueba
