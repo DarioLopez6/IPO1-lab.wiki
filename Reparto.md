@@ -46,7 +46,7 @@ Pestaña pedidos con logica base ✔️
 
 ---
 
-## Opcionales
+## Generales
 Pedido actual pudiese comprimirse al lateral derecho y cambiar su tamaño.
 
 Pop-ups variados(confirmar, finalizar pedido, ayuda, info...). (PREGUNTAR A LA PRODE SOBRE LOS POP-UPs)
