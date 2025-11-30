@@ -57,7 +57,7 @@ Producto, radiobuttoms de tipos de plato.
 
 Producto, como se muestran los productos(informacion que pide el enunciado)
 
-Pedidos (informacion que pide el enunciado)
+Pedidos (informacion que pide el enunciado) ✔️
 
 Añadir, quitar y modificar cualquier objeto
 
