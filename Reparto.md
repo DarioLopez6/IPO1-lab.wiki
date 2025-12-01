@@ -85,6 +85,8 @@ mejora de login
 
 añadir ejemplos de prueba
 
+limpieza de iconos y colores con el fondo
+
 Boton de ayuda en todas las ventanas.
 
 Adaptación a las preferencias o necesidades particulares de los usuarios. Algunos ejemplos pueden ser: cambio de tipo 
