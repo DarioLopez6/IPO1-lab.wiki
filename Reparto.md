@@ -81,7 +81,7 @@ CUIDADO error logicos(ejem. Nº telefono= 2325ma.-) IMPORTANTE
 
 entrega a domicilio solo si telefono ✔️
 
-mejora de login
+mejora de login ✔️
 
 añadir ejemplos de prueba
 
