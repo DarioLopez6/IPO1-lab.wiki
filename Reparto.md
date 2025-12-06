@@ -63,31 +63,33 @@ Pestaña pedidos con logica base ✔️
 ## Generales
 Pedido actual pudiese comprimirse al lateral derecho y cambiar su tamaño. ✔️
 
-Pop-ups variados(confirmar, finalizar pedido, ayuda, info...). (PREGUNTAR A LA PRODE SOBRE LOS POP-UPs)
+Pop-ups variados(confirmar, finalizar pedido, ayuda, info...). (PREGUNTAR A LA PRODE SOBRE LOS POP-UPs)✔️
 
-Más mensajes de error en rojo.
+Más mensajes de error en rojo.✔️
 
-Producto, radiobuttoms de tipos de plato.
+Producto, radiobuttoms de tipos de plato.✔️
 
-Producto, como se muestran los productos(informacion que pide el enunciado)
+Producto, como se muestran los productos(informacion que pide el enunciado)✔️
 
 Pedidos (informacion que pide el enunciado) ✔️
 
-Añadir, quitar y modificar cualquier objeto
+Añadir, quitar y modificar cualquier objeto✔️
 
 clientes (informacion que pide el enunciado) ✔️
 
-CUIDADO error logicos(ejem. Nº telefono= 2325ma.-) IMPORTANTE
+CUIDADO error logicos(ejem. Nº telefono= 2325ma.-) IMPORTANTE✔️
 
 entrega a domicilio solo si telefono ✔️
 
 mejora de login ✔️
 
+cuadros de diálogo para confirmacion que pueden ocasionar error, pérdida o modificación de datos ect...✔️
+
+Información de autoría de la aplicación (autor/es, fecha de realización, versión, etc.).  ✔️
+
+Boton de ayuda en todas las ventanas.✔️
+
 añadir ejemplos de prueba
-
-limpieza de iconos y colores con el fondo
-
-Boton de ayuda en todas las ventanas.
 
 Adaptación a las preferencias o necesidades particulares de los usuarios. Algunos ejemplos pueden ser: cambio de tipo 
 de fuente o de su tamaño; modificación del layout; modificación del look & feel, etc. Las capacidades de adaptación 
@@ -96,9 +98,7 @@ implementarlas.  (OPCIONAL).
 
 uso de tooltips, etc.
 
-cuadros de diálogo para confirmacion que pueden ocasionar error, pérdida o modificación de datos ect...
-
-Información de autoría de la aplicación (autor/es, fecha de realización, versión, etc.).  
+limpieza de iconos y colores con el fondo
 
 Perfeciones de funcionamiento/diseño/ect...
 
